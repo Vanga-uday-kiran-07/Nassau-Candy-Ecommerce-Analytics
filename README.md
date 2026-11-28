@@ -40,6 +40,13 @@ Nassau-Candy-Ecommerce-Analytics/
 ├── results/
 │   └── Nassau_Final_Business_Recommendations.csv
 │
+├── Screenshots/
+│   ├── Sales_Analysis.png
+│   ├── Profit_Analysis.png
+│   ├── Regional_Sales.png
+│   ├── Shipping_Lead_Time_Distribution.png
+│   └── Shipping_Lead_Time_Boxplot.png
+│
 └── README.md
 ```
 
